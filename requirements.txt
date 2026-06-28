@@ -1,0 +1,17 @@
+numpy>=1.26
+
+matplotlib>=3.8
+
+imageio>=2.37
+
+Pillow>=11.0
+
+torch>=2.1
+
+torchvision>=0.16
+
+tqdm>=4.66
+
+fvcore>=0.1.5
+
+iopath>=0.1.10
