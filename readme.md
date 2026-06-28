@@ -1,4 +1,5 @@
 # 第六次实验：基于可微渲染的三维网格优化（Differentiable Mesh Optimization）
+兰江昕憬202411081061
 
 ## 一、实验简介
 
