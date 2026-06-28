@@ -191,39 +191,39 @@ Update Vertices
 
 ## **### 7.1 初始状态**
 
-\
 
-<img src="outputs/frame_000.png" width="650">
 
-\
+<img src="frame_000.png" width="650">
+
+
 
 **### 7.2 优化中间过程**
 
-\
 
-<img src="outputs/frame_middle.png" width="650">
 
-\
+<img src="frame_middle.png" width="650">
+
+
 
 **### 7.3 最终结果**
 
-\
 
-<img src="outputs/frame_final.png" width="650">
 
-可以观察到，优化后的目标已经能够很好逼近目标剪影。\
+<img src="frame_final.png" width="650">
+
+可以观察到，优化后的目标已经能够很好逼近目标剪影。
 
 **### 7.4 优化过程 GIF**
 
-<img src="outputs/optimization.gif" width="650">
+<img src="optimization.gif" width="650">
 
 GIF 展示了模型不断向目标剪影收敛的全过程。
 
-\
+
 
 **### 7.5 Loss 曲线**
 
-<img src="outputs/loss_curve.png" width="650">
+<img src="loss_curve.png" width="650">
 
 Loss 在训练过程中不断下降，说明优化过程稳定。
 
